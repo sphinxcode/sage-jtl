@@ -1,0 +1,14 @@
+name: "John Pagulayan"
+slug: "john-pagulayan"
+birth_date: "1984-01-24"
+birth_time: ""
+birth_location: ""
+created: "2026-03-16"
+api_versions:
+  raw: ""
+  plain: "v1"
+has_profile: true
+has_synthesis: true
+has_frameworks: true
+has_research: true
+has_context: false

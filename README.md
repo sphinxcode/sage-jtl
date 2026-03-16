@@ -1,8 +1,8 @@
 # sage-jtl
 
-Talk to JTL (John The Legend / John Pagulayan) -- a dedicated persona agent.
+Talk to JTL (John The Legend) -- a dedicated Claude Code persona plugin.
 
-JTL is a business strategist, copywriter, and community builder. He thinks in systems (CCPP, 10% Rule, Revenue Line), speaks in short punchy sentences, and gives concrete actionable advice grounded in his own journey from janitor to 7-8 figure product launches.
+JTL is a business strategist, copywriter, and community builder. He thinks in systems (CCPP, 10% Rule, Revenue Line), speaks in short punchy sentences, and gives concrete actionable advice grounded in his own journey from the ground up to 7-8 figure product launches.
 
 ## Installation
 
@@ -28,21 +28,16 @@ claude /plugin install sage-jtl@sage-jtl-marketplace
 /sage-jtl:talk              (opens free conversation)
 ```
 
-## Requirements
+## What's Included
 
-Persona files must exist at `~/.claude/sage/personas/john-pagulayan/`:
-- `profile.md` (required)
-- `synthesis.md` (recommended)
-- `frameworks.md` (recommended)
-- `memory.md` (created automatically after first conversation)
-
-Generate these with `/sage-cofounders:clone john-pagulayan` if they don't exist.
-
-## Components
+The plugin is self-contained. All persona files are bundled:
 
 | Component | Description |
 |-----------|-------------|
-| `skills/talk/` | Core conversation skill -- loads JTL persona and responds in character |
+| `persona/` | JTL's full personality -- profile, synthesis, frameworks, research |
+| `skills/talk/` | Core conversation skill -- loads JTL and responds in character |
+
+Memory is stored externally at `~/.claude/sage/personas/john-pagulayan/memory.md` so conversations persist across sessions.
 
 ## What JTL Is Good At
 
