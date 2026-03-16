@@ -1,0 +1,13 @@
+{
+  "name": "sage-jtl-marketplace",
+  "owner": {
+    "name": "Sphinx Code"
+  },
+  "plugins": [
+    {
+      "name": "sage-jtl",
+      "source": "./",
+      "description": "Talk to JTL (John The Legend) -- dedicated persona agent for John Pagulayan"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "sage-jtl",
+  "version": "1.0.0",
+  "description": "Talk to JTL (John The Legend) -- a dedicated persona agent for John Pagulayan",
+  "author": {
+    "name": "Sphinx Code",
+    "url": "https://github.com/sphinxcode"
+  },
+  "repository": "https://github.com/sphinxcode/sage-jtl",
+  "license": "MIT"
+}
